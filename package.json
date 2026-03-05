@@ -1,0 +1,43 @@
+{
+  "name": "openreview",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "check": "ultracite check",
+    "fix": "ultracite fix"
+  },
+  "dependencies": {
+    "@chat-adapter/github": "^4.15.0",
+    "@chat-adapter/state-memory": "^4.15.0",
+    "@chat-adapter/state-redis": "^4.15.0",
+    "@t3-oss/env-nextjs": "^0.13.10",
+    "@vercel/analytics": "^1.6.1",
+    "@vercel/sandbox": "^1.7.1",
+    "@vercel/speed-insights": "^1.3.1",
+    "@workflow/ai": "^4.0.1-beta.54",
+    "ai": "^6.0.105",
+    "chat": "^4.15.0",
+    "next": "16.1.6",
+    "octokit": "^5.0.5",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "server-only": "^0.0.1",
+    "workflow": "4.1.0-beta.56",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "oxfmt": "^0.35.0",
+    "oxlint": "^1.50.0",
+    "tailwindcss": "^4",
+    "typescript": "^5",
+    "ultracite": "7.2.4"
+  },
+  "packageManager": "bun@1.3.9"
+}
